@@ -1,9 +1,6 @@
-# bloom-filter2
-
-Bloom filter with configurable false positive rate. Zero-dependency, single-file Python CLI.
-
+# bloom2
+Single-file Python CLI tool. Zero dependencies, Python 3.8+.
 ## Usage
-
 ```bash
-python3 bloom2.py --help
+python3 bloom2.py --test
 ```
